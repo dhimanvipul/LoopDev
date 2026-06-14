@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LoopDev | Modern Tech Solutions</title>
+    <meta name="description" content="LoopDev: Building Digital Experiences That Scale. Web development, app development, UI/UX design, and automation.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="loader-wrapper" id="loader">
+        <div class="loader-spinner"></div>
+    </div>
+
+    <!-- Animated Background -->
+    <div class="bg-animated">
+        <div class="bg-orb orb-1"></div>
+        <div class="bg-orb orb-2"></div>
+        <div class="bg-orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="" class="logo">
+                <img src="logo.png" alt="LoopDev Logo" style="height: 80px; width: auto;">
+            </a>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact" class="btn-nav">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero-section">
+        <div class="hero-content reveal">
+            <h1>Building <span class="gradient-text">Digital Experiences</span> That Scale</h1>
+            <p>Empowering businesses with cutting-edge web development, automation, and tech solutions tailored for the future.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Get Started <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#portfolio" class="btn btn-secondary">View Work</a>
+            </div>
+        </div>
+        <div class="hero-visual reveal-right">
+            <div class="floating-element main-card">
+                <div class="card-glass">
+                    <i class="fa-solid fa-code"></i>
+                    <h3>Scalable Code</h3>
+                    <div class="progress-bar"><div class="fill" style="width:85%"></div></div>
+                </div>
+            </div>
+            <div class="floating-element sub-card-1">
+                <div class="card-glass mini">
+                    <i class="fa-solid fa-rocket"></i>
+                    <p>Performance</p>
+                </div>
+            </div>
+            <div class="floating-element sub-card-2">
+                <div class="card-glass mini">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <p>Secure</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="section-header reveal">
+            <h2 class="section-title">Our <span class="gradient-text">Services</span></h2>
+            <p class="section-subtitle">Comprehensive tech solutions to elevate your brand and streamline your operations.</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card reveal-up" style="transition-delay: 0.1s;">
+                <div class="service-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                <h3>Web Development</h3>
+                <p>Custom, responsive, and blazing-fast websites built with modern technologies.</p>
+            </div>
+            <div class="service-card reveal-up" style="transition-delay: 0.2s;">
+                <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                <h3>App Development</h3>
+                <p>Native and cross-platform mobile applications that deliver seamless experiences.</p>
+            </div>
+            <div class="service-card reveal-up" style="transition-delay: 0.3s;">
+                <div class="service-icon"><i class="fa-solid fa-pen-nib"></i></div>
+                <h3>UI/UX Design</h3>
+                <p>Intuitive and aesthetic interfaces designed to maximize user engagement.</p>
+            </div>
+            <div class="service-card reveal-up" style="transition-delay: 0.4s;">
+                <div class="service-icon"><i class="fa-solid fa-gears"></i></div>
+                <h3>Automation Tools</h3>
+                <p>Smart automation solutions to reduce manual work and increase efficiency.</p>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="about-container">
+            <div class="about-visual reveal-left">
+                <div class="about-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?q=80&w=2070&auto=format&fit=crop" alt="Team collaborating on tech">
+                    <div class="experience-badge floating">
+                        <span class="number">10+</span>
+                        <span class="text">Years of<br>Innovation</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-content reveal-right">
+                <h2 class="section-title">Who is <span class="gradient-text">LoopDev?</span></h2>
+                <p>We are a forward-thinking technology agency dedicated to building digital products that make an impact. At LoopDev, we merge creativity with technical excellence to deliver solutions that are not just functional, but extraordinary.</p>
+                <ul class="about-features">
+                    <li><i class="fa-solid fa-check-circle"></i> Focus on Scalability & Performance</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Modern, Future-Proof Architecture</li>
+                    <li><i class="fa-solid fa-check-circle"></i> User-Centric Design Philosophy</li>
+                </ul>
+                <a href="#contact" class="btn btn-outline">Partner With Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="section">
+        <div class="section-header reveal">
+            <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+            <p class="section-subtitle">A glimpse into our recent successful digital transformations.</p>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item reveal-up" style="transition-delay: 0.1s;">
+                <div class="portfolio-img">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2015&auto=format&fit=crop" alt="FinTech Project">
+                    <div class="portfolio-overlay">
+                        <div class="overlay-content">
+                            <h3>FinTech Dashboard</h3>
+                            <p>Web App / UI Design</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="portfolio-item reveal-up" style="transition-delay: 0.2s;">
+                <div class="portfolio-img">
+                    <img src="https://images.unsplash.com/photo-1555421689-491a97ff2040?q=80&w=2070&auto=format&fit=crop" alt="E-Commerce Project">
+                    <div class="portfolio-overlay">
+                        <div class="overlay-content">
+                            <h3>E-Commerce Platform</h3>
+                            <p>Full-Stack / SEO</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <div class="portfolio-item reveal-up" style="transition-delay: 0.4s;">
+                <div class="portfolio-img">
+                    <img src="https://images.unsplash.com/photo-1618761714954-0b8cd0026356?q=80&w=2070&auto=format&fit=crop" alt="Health App Project">
+                    <div class="portfolio-overlay">
+                        <div class="overlay-content">
+                            <h3>Health App</h3>
+                            <p>Mobile App</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="section">
+        <div class="section-header reveal">
+            <h2 class="section-title">Client <span class="gradient-text">Feedback</span></h2>
+            <p class="section-subtitle">What our partners say about working with LoopDev.</p>
+        </div>
+        <div class="testimonials-container">
+            <div class="testimonial-card reveal-up" style="transition-delay: 0.1s;">
+                <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                <p class="testimonial-text">"LoopDev transformed our outdated platform into a modern masterpiece. The speed and design are unbelievable. Highly recommended!"</p>
+                <div class="client-info">
+                    <div class="client-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div>
+                        <h4>Karan Kumar</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card reveal-up" style="transition-delay: 0.2s;">
+                <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                <p class="testimonial-text">"The automation tools they built saved us hundreds of hours a month. Professional, responsive, and incredibly skilled team."</p>
+                <div class="client-info">
+                    <div class="client-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div>
+                        <h4>Vipul Dhiman</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card reveal-up" style="transition-delay: 0.3s;">
+                <div class="quote-icon"><i class="fa-solid fa-quote-left"></i></div>
+                <p class="testimonial-text">"From UI design to the final deployment, the process was seamless. They truly understand what a modern SaaS needs."</p>
+                <div class="client-info">
+                    <div class="client-avatar">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div>
+                        <h4>Prapti</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="contact-container reveal">
+            <div class="contact-info">
+                <h2 class="section-title">Let's <span class="gradient-text">Connect</span></h2>
+                <p>Ready to start your next big project? Get in touch with us and let's build something amazing together.</p>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <h4>Email Us</h4>
+                            <p>info@loopdev.in</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div>
+                            <h4>Call Us</h4>
+                            <p>+91 95081-17650</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Ground Floor, Sector-63, Noida, Uttar Pradesh, 201307, India</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-form-wrapper">
+                <form action="https://formsubmit.co/info@loopdev.in" method="POST" id="contact-form" class="contact-form">
+                    <!-- FormSubmit Configuration -->
+                    <input type="hidden" name="_subject" value="New message from LoopDev Website">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_template" value="table">
+                    <div class="form-group">
+                        <input type="text" id="name" name="user_name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="user_email" required placeholder=" ">
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="user_phone" placeholder=" ">
+                        <label for="phone">Phone Number</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" required placeholder=" " rows="4"></textarea>
+                        <label for="message">Your Message</label>
+                    </div>
+                    <div class="form-message" id="form-message"></div>
+                    <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                        <span>Send Message</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <img src="logo.png" alt="LoopDev Logo" style="height: 80px; width: auto;">
+                </a>
+                <p>Building Digital Experiences That Scale.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LoopDev. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
